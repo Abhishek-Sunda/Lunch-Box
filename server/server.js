@@ -7,7 +7,6 @@ const helmet   = require("helmet");
 const app      = express();
 const PORT     = 3000;
 
-
 //Middleware 1 – Security - Enables security-related HTTP headers.
 app.use(helmet()); 
 //Middleware 2 – JSON parsing
